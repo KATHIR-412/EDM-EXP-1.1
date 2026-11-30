@@ -5,45 +5,109 @@
 To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## REQUIREMENTS
-
-  1. Autodesk fusion 360
-  2. Windows 10
-  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
-  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-  
-## PROCEDURE
-
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+# Software:
+Fusion 360 / CAD modelling software.
+# Drafting Tools / Commands:
+Draw Commands: Line, Circle (Center-Radius, Center-Diameter), Arc,Trim and
+Offset.
+#Modify Commands:
+Fillet, Mirror, Polar Array, Trim and Extend.
+ 
+## PROCEDURE:
+## Step 1: Setting Up the Workspace and Reference Axes
+1. Set the drawing units to millimeters (mm) with a precision of 0.00m
+2. Create a vertical centerline through the main axis of symmetry.
+3.  3. Create the required horizontal reference lines with respect to the origin: the top circle center is 65 mm Above the central axis; the middle lower horizontal reference is 26 mm below the central axis; the bottom circle center is 24 mm below the middle horizontal reference, making it 50 mm below the central axis
 
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="272" height="443" alt="image" src="https://github.com/user-attachments/assets/086acc6c-01da-433b-91d5-be648739ffb5" />
 
+## Step 2: Creating the Central Profile
+1. From the main origin, create the reference circles: inner circle
+  Ø40 mm (R20 mm) and outer pitch circle Ø66 mm (R33mm).
+ 2. Create the internal circular cutouts with radius R6 mm.
+  3. Arrange the R6 mm semicircular cutouts uniformly around the central
+profile using a Polar Array with 6 items.
+.4. Trim the unwanted portions of the arcs to obtain the required
+continuous internal star/spline profile.
+
+<img width="299" height="389" alt="image" src="https://github.com/user-attachments/assets/7e837264-e51e-4a7f-bf49-8e413b084158" />
+
+## Step 3: Creating the Outer Lugs and Circular Ends
+1.Top Lug: At 65 mm above the center, create an inner hole of Ø20 mm (R10 mm) and an outer boundary circle of Ø32 mm (R16 mm).
+2.Bottom Center Lug: At 50 mm below the main center along the vertical centerline, create an inner hole of Ø10 mm (R5 mm) and an outer arc of
+Ø20 mm (R10 mm). 
+3.Left and Right Lower Lugs:Locate the centers 47 mm to the left and right of the vertical centerline and 26 mm
+below the main center. For the left side, use an inner hole of R7 mm and an outer curve of R10 mm
+4. For the right side, use an outer curve of R10 mm with a symmetric arrangement.
+
+<img width="291" height="511" alt="image" src="https://github.com/user-attachments/assets/392c2464-2c6d-4899-94aa-6ee9ee3c1422" />
+
+## Step 4: Creating Connecting Tangent Arcs and Fillet
+1.Upper Outer Curves:Connect the outer boundary of the top lug to the central profile
+using concave arcs of R64 mm on both sides using the Tangent-Tangent-Radius (TTR)
+Fillet method.
+2.Lower Outer Tangent Arcs: Create the connecting fillets between the central body
+and lower side lugs: left-side transition fillet R20 mm and right-side transition fillet R10 mm. 
+3. Create the bottom connecting arc between the bottom center lug and the lower side
+lugs using a radius of R20 mm.
+##BStep 5: Trimming and Dimensioning
+1. Use the Trim command to remove construction lines, overlapping arcs and unwanted internal geometric elements.
+ 2. Apply centerlines to all the circular holes. 3. Add the required dimensions: Ø20, Ø32, Ø40, Ø66, R64, R20, R10, R7, R6 and linear dimensions 65, 26, 24 and 47 mm.
 ## OUTPUT
+The completed 2D mechanical sketch is obtained in the modelling software
+according to the given dimensions and specifications.
 
-<img width="644" height="498" alt="image" src="https://github.com/user-attachments/assets/18331b9e-977b-45f7-b583-b380cc2d7083" />
+<img width="338" height="368" alt="image" src="https://github.com/user-attachments/assets/c4fd016a-a1ac-4741-a2fa-ffb46464f22e" />
+
+<img width="435" height="298" alt="image" src="https://github.com/user-attachments/assets/86e2e19a-2022-4369-bf2a-33a4464d3b2e" />
+
+<img width="713" height="507" alt="Screenshot 2026-11-30 150306" src="https://github.com/user-attachments/assets/06fc474d-cfd1-4b54-bf52-686e6f321ac2" />
 
 ## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+Thus, the given 2D sketch was successfully designed and drafted
+using Fusion 360.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
